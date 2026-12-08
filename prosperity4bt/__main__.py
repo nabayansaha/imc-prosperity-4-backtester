@@ -232,7 +232,7 @@ def format_path(path: Path) -> str:
 
 def version_callback(value: bool) -> None:
     if value:
-        print(f"prosperity4btest {metadata.version(__package__)}")
+        print(f"prosperity4btest {metadata.version('prosperity4btest')}")
         sys.exit(0)
 
 
