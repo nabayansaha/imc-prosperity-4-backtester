@@ -8,6 +8,26 @@ from prosperity4bt.file_reader import FileReader
 DEFAULT_POSITION_LIMIT = 50
 
 LIMITS: dict[str, int] = {
+    # Round 0 (tutorial)
+    "EMERALDS": 80,
+    "TOMATOES": 80,
+    # Rounds 1-2
+    "ASH_COATED_OSMIUM": 80,
+    "INTARIAN_PEPPER_ROOT": 80,
+    # Rounds 3-4
+    "HYDROGEL_PACK": 200,
+    "VELVETFRUIT_EXTRACT": 200,
+    "VEV_4000": 300,
+    "VEV_4500": 300,
+    "VEV_5000": 300,
+    "VEV_5100": 300,
+    "VEV_5200": 300,
+    "VEV_5300": 300,
+    "VEV_5400": 300,
+    "VEV_5500": 300,
+    "VEV_6000": 300,
+    "VEV_6500": 300,
+    # Round 5
     "GALAXY_SOUNDS_DARK_MATTER": 10,
     "GALAXY_SOUNDS_BLACK_HOLES": 10,
     "GALAXY_SOUNDS_PLANETARY_RINGS": 10,
