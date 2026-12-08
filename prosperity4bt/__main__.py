@@ -375,7 +375,18 @@ def cli(
         open_visualizer(output_file)
 
 
+SUBCOMMANDS = {"cli", "invest"}
+APP_OPTIONS = {"--help", "-h", "--install-completion", "--show-completion"}
+
+
 def main() -> None:
+    # The documented usage is `prosperity4btest <algorithm> <days>`. Since the `invest`
+    # subcommand was added, Typer requires an explicit subcommand, so anything that is
+    # not a subcommand or an app-level option is routed to the backtest (`cli`) command.
+    # `prosperity4btest cli <algorithm> <days>` keeps working.
+    if len(sys.argv) > 1 and sys.argv[1] not in SUBCOMMANDS | APP_OPTIONS:
+        sys.argv.insert(1, "cli")
+
     app()
 
 
